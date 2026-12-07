@@ -29,7 +29,7 @@ export default function Books() {
             <h2 className={styles.subtitle}>{t.sub}</h2>
             <p className={styles.blurb}>{t.desc}</p>
             <div className={styles.buttonGroup}>
-              <NeonButton onClick={() => window.open('https://written.app/book/57972d30-6484-43a6-adbc-239c32bc6641', '_blank')}>
+              <NeonButton onClick={() => window.open('https://written.app/book/57972d30-6484-43a6-adbc-239c32bc6641/book/57972d30-6484-43a6-adbc-239c32bc6641', '_blank')}>
                 {t.btn}
               </NeonButton>
             </div>
