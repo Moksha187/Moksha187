@@ -111,3 +111,42 @@
   text-decoration: none;
   box-shadow: 0 0 20px #d4af37, 0 0 40px #d4af37;
 }
+
+.emailLink {
+  display: inline-block;
+  color: #d4af37;
+  font-family: monospace;
+  font-size: 1.1rem;
+  text-decoration: none;
+  border-bottom: 1px dashed #d4af37;
+  padding-bottom: 2px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.emailLink:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #d4af37;
+  border-bottom-color: #fff;
+  text-decoration: none;
+}
+
+.orDivider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #666;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin: 20px 0;
+}
+
+.orDivider::before,
+.orDivider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.orDivider::before { margin-right: 15px; }
+.orDivider::after { margin-left: 15px; }

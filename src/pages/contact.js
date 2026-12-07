@@ -1,6 +1,7 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import styles from './contact.module.css';
+import ContactForm from '../components/ContactForm';
 
 export default function Contact() {
   return (
@@ -19,9 +20,14 @@ export default function Contact() {
           
           <p className={styles.invite}>For rights inquiries, interviews, or just to say hello:</p>
           
-          <a href="mailto:Artem.Komorowski@proton.me" className={styles.emailButton}>
+          {/* Добавляем прямую ссылку на почту */}
+          <a href="mailto:Artem.Komorowski@proton.me" className={styles.emailLink}>
             Artem.Komorowski@proton.me
           </a>
+
+          <div className={styles.orDivider}>OR USE THE FORM</div>
+          
+          <ContactForm />
         </div>
       </main>
     </Layout>
