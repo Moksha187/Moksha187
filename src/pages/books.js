@@ -6,32 +6,54 @@ import NeonButton from '../components/NeonButton';
 
 const booksData = [
   {
-    id: 1,
+    id: 0, // Free Edition
+    title: "THE SAFEHOUSE",
+    subtitle: "Moksha 187: Book I (Free Edition)",
+    desc: "START THE MOKSHA 187 CYCLE FOR FREE. He can do anything. That is the problem. Forty-two years old, an engineer on the Ob, a well-cut coat and a face nobody remembers. In the documents he is Tikhon Goncharov. He knows what he is, and he has spent twenty years making sure nobody else does. Because the moment he uses what he has, he lights up.",
+    image: "/img/book-cover.png",
+    link: "https://written.app/book/658f0653-445f-4c95-ae9a-e16fe05dcc3f",
+    isFree: true
+  },
+  {
+    id: 1, // Paid Edition
     title: "THE SAFEHOUSE",
     subtitle: "Moksha 187: Book I",
     desc: "He can do anything. That is the problem. Forty-two years old, an engineer on the Ob, a well-cut coat and a face nobody remembers. In the documents he is Tikhon Goncharov. He knows what he is, and he has spent twenty years making sure nobody else does. Because the moment he uses what he has, he lights up.",
     image: "/img/book-cover.png",
-    link: "https://written.app/book/57972d30-6484-43a6-adbc-239c32bc6641"
+    link: "https://written.app/book/57972d30-6484-43a6-adbc-239c32bc6641",
+    isFree: false
   },
   {
-    id: 2,
+    id: 2, // Book II
     title: "THE SHAR",
     subtitle: "Moksha 187: Book II",
     desc: "The hunt for Line 187 moves beyond the cold rivers of Siberia. The Lantern Rule has been broken, the ledger has been opened, and the silence of the Big One is about to end. Tikhon Goncharov is no longer hiding. He has stepped through the door. The second circle is closing.",
     image: "/img/book-cover-2.png",
-    link: "https://written.app/book/08311793-161a-4e64-8e8d-a86154230082"
+    link: "https://written.app/book/08311793-161a-4e64-8e8d-a86154230082",
+    isFree: false
   }
 ];
 
 export default function Books() {
   const { i18n } = useDocusaurusContext();
   
-  // Простой перевод заголовка кнопки для разных языков
-  const btnText = i18n.currentLocale === 'es' ? 'Comprar en Written.app' :
-                  i18n.currentLocale === 'fr' ? 'Acheter sur Written.app' :
-                  i18n.currentLocale === 'de' ? 'Auf Written.app kaufen' :
-                  i18n.currentLocale === 'pl' ? 'Kup na Written.app' :
-                  i18n.currentLocale === 'it' ? 'Acquista su Written.app' : 'Buy on Written.app';
+  const getBtnText = (isFree, locale) => {
+    if (isFree) {
+      if (locale === 'es') return 'Leer gratis';
+      if (locale === 'fr') return 'Lire gratuitement';
+      if (locale === 'de') return 'Kostenlos lesen';
+      if (locale === 'pl') return 'Czytaj za darmo';
+      if (locale === 'it') return 'Leggi gratuitamente';
+      return 'Read for Free';
+    } else {
+      if (locale === 'es') return 'Comprar en Written.app';
+      if (locale === 'fr') return 'Acheter sur Written.app';
+      if (locale === 'de') return 'Auf Written.app kaufen';
+      if (locale === 'pl') return 'Kup na Written.app';
+      if (locale === 'it') return 'Acquista su Written.app';
+      return 'Buy on Written.app';
+    }
+  };
 
   return (
     <Layout title="Books" description="The Moksha 187 Series">
@@ -48,7 +70,7 @@ export default function Books() {
                 <p className={styles.blurb}>{book.desc}</p>
                 <div className={styles.buttonGroup}>
                   <NeonButton onClick={() => window.open(book.link, '_blank')}>
-                    {btnText}
+                    {getBtnText(book.isFree, i18n.currentLocale)}
                   </NeonButton>
                 </div>
               </div>
