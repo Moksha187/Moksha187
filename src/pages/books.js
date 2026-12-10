@@ -31,6 +31,15 @@ const booksData = [
     image: "/img/book-cover-2.png",
     link: "https://written.app/book/08311793-161a-4e64-8e8d-a86154230082",
     isFree: false
+  },
+  {
+    id: 3, // Book III
+    title: "THIRTEEN BREEDS",
+    subtitle: "Moksha 187: Book III",
+    desc: "The hunt for Line 187 moves beneath the skin. Ariy and Vera have uncovered the cosmic scale of the debt, but the true horror lies within human biology. In the underground markets, human faces are sold as registered inventory. In the laboratories, fear is measured as a harvestable resource. And in Vera's bloodline, a fifty-two generation old contract is about to activate. Humanity is not simply a creation. It is a product. The third circle is closing.",
+    image: "/img/book-cover-3.png",
+    link: "https://written.app/book/abf7943e-5bbe-4c6d-b781-ccc2e01937cc",
+    isFree: false
   }
 ];
 
