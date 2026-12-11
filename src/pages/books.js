@@ -40,6 +40,15 @@ const booksData = [
     image: "/img/book-cover-3.png",
     link: "https://written.app/book/abf7943e-5bbe-4c6d-b781-ccc2e01937cc",
     isFree: false
+  },
+  {
+    id: 4, // Book IV
+    title: "THE REGISTER",
+    subtitle: "Moksha 187: Book IV",
+    desc: "Death is not an escape. It is an administrative procedure. Ariy thought he knew the system. But when a legally flawless assassination puts him on the other side of the ledger, he discovers that the afterlife is a processing facility. To return to his body, he must descend through the Seven Floors, resist the false teachers of light, and confront the two signatures on the original contract—one made in the present, and one made eleven thousand years ago. The scales are waiting.",
+    image: "/img/book-cover-4.png",
+    link: "https://written.app/book/edaa5c80-b116-4dd4-93cf-0e8908b1e52f",
+    isFree: false
   }
 ];
 
