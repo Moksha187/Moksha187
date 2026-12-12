@@ -13,7 +13,8 @@ export default function Press() {
           <section className={styles.section}>
             <h2>About the Author</h2>
             <p><strong>Artem Komorowski</strong> writes at a table facing north. He lives in Western Siberia, on the Ob River. He approaches storytelling with the precision of an engineer and the vision of a mythmaker. The Moksha 187 cycle is a ten-book series exploring the price of creation, the sterile bureaucracy of the afterlife, and the fine line between what is made and what is born.</p>
-            <a href="mailto:Artem.Komorowski@proton.me" className={styles.downloadBtn}>Contact for Interviews</a>
+            {/* Исправлено: теперь кнопка ведет на страницу с рабочей формой */}
+            <a href="/contact" className={styles.downloadBtn}>Contact for Interviews</a>
           </section>
 
           <section className={styles.section}>
@@ -33,6 +34,8 @@ export default function Press() {
             <div className={styles.assetGrid}>
               <a href="/img/book-cover.png" download className={styles.downloadBtn}>Download Book I Cover</a>
               <a href="/img/book-cover-2.png" download className={styles.downloadBtn}>Download Book II Cover</a>
+              <a href="/img/book-cover-3.png" download className={styles.downloadBtn}>Download Book III Cover</a>
+              <a href="/img/book-cover-4.png" download className={styles.downloadBtn}>Download Book IV Cover</a>
               <a href="/img/book-cover-5.png" download className={styles.downloadBtn}>Download Book V Cover</a>
               <a href="/img/author.jpg" download className={styles.downloadBtn}>Download Author Portrait</a>
             </div>
