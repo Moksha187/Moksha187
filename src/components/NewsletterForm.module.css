@@ -8,69 +8,48 @@
   text-align: center; 
   box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
 }
-.newsletterContainer h3 { 
+.newsletterContainer h3 { color: #fff; font-size: 1.8rem; margin-bottom: 10px; }
+.newsletterContainer p { color: #b0b0b0; margin-bottom: 25px; }
+
+.form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+.input { 
+  flex: 1; 
+  min-width: 250px; 
+  padding: 12px 15px; 
+  background: rgba(255,255,255,0.05); 
+  border: 1px solid rgba(212,175,55,0.3); 
+  border-radius: 6px; 
   color: #fff; 
-  font-size: 1.8rem; 
-  margin-bottom: 10px; 
+  font-family: 'Montserrat', sans-serif; 
+  outline: none; 
 }
-.newsletterContainer p { 
-  color: #b0b0b0; 
-  margin-bottom: 25px; 
+.input:focus { border-color: #d4af37; box-shadow: 0 0 10px rgba(212,175,55,0.3); }
+
+.button { 
+  padding: 12px 30px; 
+  background: transparent; 
+  color: #d4af37; 
+  border: 2px solid #d4af37; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  text-transform: uppercase; 
+  letter-spacing: 1px; 
+  font-weight: bold; 
+  transition: all 0.3s ease; 
+}
+.button:hover { 
+  background: #d4af37; 
+  color: #000; 
+  box-shadow: 0 0 15px #d4af37; 
 }
 
-/* Стили для переопределения стандартной белой формы MailerLite */
-.mlFormWrapper :global(#mlb2-49864502.ml-form-embedContainer) {
-  width: 100% !important;
-}
-
-.mlFormWrapper :global(.ml-form-embedWrapper) {
-  background-color: transparent !important;
-  border: none !important;
-}
-
-.mlFormWrapper :global(.ml-form-embedBody) {
-  padding: 0 !important;
-}
-
-.mlFormWrapper :global(.ml-form-embedContent) {
-  display: none !important; /* Скрываем дублирующийся заголовок "Newsletter" */
-}
-
-.mlFormWrapper :global(input.form-control) {
-  background-color: rgba(255, 255, 255, 0.05) !important;
-  color: #fff !important;
-  border: 1px solid rgba(212, 175, 55, 0.3) !important;
-  border-radius: 6px !important;
-  font-family: 'Montserrat', sans-serif !important;
-  padding: 12px 15px !important;
-  margin-bottom: 15px !important;
-}
-
-.mlFormWrapper :global(input.form-control:focus) {
-  border-color: #d4af37 !important;
-  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3) !important;
-  outline: none !important;
-}
-
-.mlFormWrapper :global(.ml-form-embedSubmit button.primary) {
-  background-color: transparent !important;
-  color: #d4af37 !important;
-  border: 2px solid #d4af37 !important;
-  border-radius: 6px !important;
-  padding: 12px !important;
-  text-transform: uppercase !important;
-  letter-spacing: 1px !important;
-  font-weight: bold !important;
-  transition: all 0.3s ease !important;
-}
-
-.mlFormWrapper :global(.ml-form-embedSubmit button.primary:hover) {
-  background-color: #d4af37 !important;
-  color: #000 !important;
-  box-shadow: 0 0 15px #d4af37 !important;
-}
-
-.mlFormWrapper :global(.ml-form-successContent h4),
-.mlFormWrapper :global(.ml-form-successContent p) {
-  color: #d4af37 !important;
+.successMsg { 
+  color: #28a745; 
+  font-weight: bold; 
+  font-size: 1.1rem; 
+  padding: 15px; 
+  border: 1px solid #28a745; 
+  border-radius: 6px; 
+  background: rgba(40,167,69,0.1); 
 }
