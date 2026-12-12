@@ -20,6 +20,22 @@ const config = {
     locales: ['en', 'es', 'fr', 'de', 'pl', 'it'],
   },
 
+  plugins: [
+    [
+      'docusaurus-plugin-cookie-consent',
+      {
+        title: 'Cookie Consent',
+        description: 'We use only essential cookies to ensure the basic functionality of this website. We do not use analytics or advertising cookies.',
+        links: [
+          { label: 'Privacy Policy', href: '/privacy' },
+          { label: 'Cookie Policy', href: '/cookies' },
+        ],
+        acceptAllText: 'Accept Essential Cookies',
+        rejectAllText: 'Decline',
+        preferencesText: 'Manage Preferences',
+      },
+    ],
+  ],
   presets: [
     [
       'classic',
@@ -71,6 +87,16 @@ const config = {
       footer: {
         style: 'dark',
         copyright: `Copyright © ${new Date().getFullYear()} Artem Komorowski.`,
+      links: [
+        {
+          title: 'Legal',
+          items: [
+            { label: 'Privacy Policy', to: '/privacy' },
+            { label: 'Cookie Policy', to: '/cookies' },
+            { label: 'Terms of Service', to: '/terms' },
+          ],
+        },
+      ],
       },
       prism: { theme: prismThemes.github, darkTheme: prismThemes.dracula },
     }),

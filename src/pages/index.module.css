@@ -10,7 +10,6 @@
   position: relative;
   text-align: center;
 }
-
 .heroSection::before {
   content: '';
   position: absolute;
@@ -18,12 +17,10 @@
   background: rgba(10, 10, 15, 0.6);
   z-index: 1;
 }
-
 .heroTitle, .heroSubtitle, .heroSection > button {
   position: relative;
   z-index: 2;
 }
-
 .heroTitle {
   font-size: 5rem;
   font-weight: 900;
@@ -32,7 +29,6 @@
   text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
   margin-bottom: 10px;
 }
-
 .heroSubtitle {
   font-size: 1.5rem;
   color: #d4af37;
@@ -41,14 +37,13 @@
   text-transform: uppercase;
 }
 
-/* Новый блок для Дискорда */
+/* Discord Section */
 .discordSection {
   padding: 80px 20px;
-  background-color: #0d0d11;
+  background-color: transparent;
   display: flex;
   justify-content: center;
 }
-
 .discordContainer {
   max-width: 1000px;
   width: 100%;
@@ -60,14 +55,12 @@
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
-
 .discordBanner {
   flex: 1;
   min-width: 300px;
   object-fit: cover;
   max-width: 50%;
 }
-
 .discordContent {
   flex: 1;
   min-width: 300px;
@@ -77,14 +70,12 @@
   justify-content: center;
   align-items: flex-start;
 }
-
 .discordTitle {
   font-size: 2rem;
   color: #fff;
   margin-bottom: 15px;
   text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
 }
-
 .discordDesc {
   font-size: 1.1rem;
   color: #b0b0b0;
