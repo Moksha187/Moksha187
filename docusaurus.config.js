@@ -50,6 +50,16 @@ const config = {
   themeConfig:
     ({
       metadata: [
+
+        // Open Graph / Social Media Meta Tags
+        { property: 'og:image', content: 'https://moksha187.vercel.app/img/og-preview.jpg' },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
+        { property: 'og:title', content: 'Moksha 187 - The Universe of Artem Komorowski' },
+        { property: 'og:description', content: 'A ten-book mythological thriller series exploring the price of creation and the fine line between what is made and what is born.' },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:image', content: 'https://moksha187.vercel.app/img/og-preview.jpg' },
+
         { name: 'keywords', content: 'Moksha 187, Artem Komorowski, sci-fi thriller, mythological thriller, cosmic horror, Sumerian mythology, book series, dark fantasy' },
         { name: 'author', content: 'Artem Komorowski' },
         { property: 'og:type', content: 'website' },
