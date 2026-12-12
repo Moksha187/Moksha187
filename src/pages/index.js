@@ -18,7 +18,7 @@ export default function Home() {
   const t = texts[i18n.currentLocale] || texts.en;
   
   // ВСТАВЬ СЮДА СВОЮ ССЫЛКУ-ПРИГЛАШЕНИЕ В DISCORD
-  const discordInviteLink = "https://discord.gg/ТВОЯ_ССЫЛКА"; 
+  const discordInviteLink = "https://discord.gg/aNbWkzzNn"; 
 
   return (
     <Layout title="Moksha 187" description="The Safehouse">
