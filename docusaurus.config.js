@@ -36,6 +36,14 @@ const config = {
       },
     ],
   ],
+  
+  scripts: [
+    {
+      src: 'https://assets.mailerlite.com/js/universal.js',
+      async: true,
+    },
+  ],
+
   presets: [
     [
       'classic',
