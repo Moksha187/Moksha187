@@ -9,7 +9,7 @@ const config = {
   url: 'https://moksha187.vercel.app',
   baseUrl: '/',
   organizationName: 'Moksha187',
-  projectName: 'my-website',
+  projectName: 'Moksha187.github.io',
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
@@ -33,6 +33,26 @@ const config = {
 
   themeConfig:
     ({
+      metadata: [
+        { name: 'keywords', content: 'Moksha 187, Artem Komorowski, sci-fi thriller, mythological thriller, cosmic horror, Sumerian mythology, book series, dark fantasy' },
+        { name: 'author', content: 'Artem Komorowski' },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:site_name', content: 'Moksha 187' },
+        {
+          tagName: 'script',
+          attributes: { type: 'application/ld+json' },
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BookSeries',
+            name: 'Moksha 187',
+            author: {
+              '@type': 'Person',
+              name: 'Artem Komorowski',
+            },
+            description: 'A ten-book mythological thriller series exploring the price of creation, the sterile bureaucracy of the afterlife, and the fine line between what is made and what is born.',
+          }),
+        },
+      ],
       colorMode: {
         defaultMode: 'dark',
         disableSwitch: false,
