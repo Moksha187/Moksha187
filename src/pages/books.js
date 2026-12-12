@@ -49,6 +49,15 @@ const booksData = [
     image: "/img/book-cover-4.png",
     link: "https://written.app/book/edaa5c80-b116-4dd4-93cf-0e8908b1e52f",
     isFree: false
+  },
+  {
+    id: 5, // Book V
+    title: "THE BLACK CUBE",
+    subtitle: "Moksha 187: Book V",
+    desc: "The system has a heart. And it is blind. Ariy has survived the Register. He has walked through the Seven Floors. But now, he has found the source of the signal. Saturn is not just a planet—its hexagonal storm is a projection of the Black Cube. As Ariy and Vera trace the architecture of the domes, they confront Yaldabaoth: a blind, tragic creator who believes he is the only god. To win, Ariy must use something the system cannot consume: quiet, unaddressed joy. But the first victory will demand a terrible price.",
+    image: "/img/book-cover-5.png",
+    link: "https://written.app/book/fecb843e-90c4-464d-82c6-52c87179eb23",
+    isFree: false
   }
 ];
 
