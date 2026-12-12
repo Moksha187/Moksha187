@@ -90,6 +90,8 @@ const config = {
         items: [
           {to: '/books', label: 'Books', position: 'left'},
           {to: '/about', label: 'Author', position: 'left'},
+          {to: '/sample', label: 'Read Sample', position: 'left'},
+          {to: '/press', label: 'Press Kit', position: 'left'},
           {to: '/contact', label: 'Contact', position: 'left'},
           {type: 'localeDropdown', position: 'right'},
         ],
@@ -104,6 +106,7 @@ const config = {
             { label: 'Privacy Policy', to: '/privacy' },
             { label: 'Cookie Policy', to: '/cookies' },
             { label: 'Terms of Service', to: '/terms' },
+            { label: 'Press Kit', to: '/press' },
           ],
         },
       ],

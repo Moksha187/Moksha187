@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import styles from './index.module.css';
 import NeonButton from '../components/NeonButton';
+import NewsletterForm from '../components/NewsletterForm';
 
 const texts = {
   en: { title: "THE SAFEHOUSE", sub: "A NOVEL BY ARTEM KOMOROWSKI", btn: "DISCOVER THE SERIES", dTitle: "JOIN THE NETWORK", dDesc: "Discuss the series, get early previews, and connect with other readers.", dBtn: "JOIN DISCORD" },
@@ -17,7 +18,6 @@ export default function Home() {
   const { i18n } = useDocusaurusContext();
   const t = texts[i18n.currentLocale] || texts.en;
   
-  // ВСТАВЬ СЮДА СВОЮ ССЫЛКУ-ПРИГЛАШЕНИЕ В DISCORD
   const discordInviteLink = "https://discord.gg/aNbWkzzNn"; 
 
   return (
@@ -42,6 +42,10 @@ export default function Home() {
               </NeonButton>
             </div>
           </div>
+        </div>
+
+        <div className={styles.newsletterSection}>
+          <NewsletterForm />
         </div>
       </main>
     </Layout>
