@@ -25,6 +25,7 @@ export default function Press() {
               <li><strong>Book IV: The Register</strong> — Death is not an escape. It is an administrative procedure.</li>
               <li><strong>Book V: The Black Cube</strong> — The system has a heart. And it is blind.</li>
               <li><strong>Book VI: Root Humanity</strong> — Every system has a root. Every root has a price.</li>
+              <li><strong>Book VII: The False Ashtar</strong> — The voice of light has been speaking for seventy years. It is not his.</li>
             </ul>
           </section>
 
@@ -38,6 +39,7 @@ export default function Press() {
               <a href="/img/book-cover-4.png" download className={styles.downloadBtn}>Download Book IV Cover</a>
               <a href="/img/book-cover-5.png" download className={styles.downloadBtn}>Download Book V Cover</a>
               <a href="/img/book-cover-6.png" download className={styles.downloadBtn}>Download Book VI Cover</a>
+              <a href="/img/book-cover-7.png" download className={styles.downloadBtn}>Download Book VII Cover</a>
               <a href="/img/author.jpg" download className={styles.downloadBtn}>Download Author Portrait</a>
             </div>
           </section>

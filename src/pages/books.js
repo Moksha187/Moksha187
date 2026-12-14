@@ -39,6 +39,11 @@ const booksData = [
     id: 6, title: "ROOT HUMANITY", subtitle: "Moksha 187: Book VI",
     desc: "Every system has a root. Every root has a price. Ariy has broken the first module, but to finish the war, he must go back to the very beginning. Journeying to the ancient lake of Nogan-Kul, Ariy and Vera uncover the original case file of humanity. There are two signatures on the original contract. And the first signature belongs to him.",
     image: "/img/book-cover-6.png", link: "https://written.app/book/9cf2cabe-b3fd-4a8a-979b-d70c16d064f4", isFree: false
+  },
+  {
+    id: 7, title: "THE FALSE ASHTAR", subtitle: "Moksha 187: Book VII",
+    desc: "The voice of light has been speaking for seventy years. It is not his. Ariy climbs the 144 steps of the hierarchy to ask for help and discovers that the transmissions attributed to Ashtar since 1952 are a forgery—a constructed entity that can mimic everything except breath. The clay remembers intention. The original said 'we ask.' The transcript says 'we demand.' The real Ashtar is found behind an unlocked door. And to break the second module, Vera will pay with her memory.",
+    image: "/img/book-cover-7.png", link: "https://written.app/book/aa82a304-cd70-4a2a-b25c-44b229649b7f", isFree: false
   }
 ];
 
